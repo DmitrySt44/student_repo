@@ -1,6 +1,7 @@
 import os
 from fastapi import FastAPI
 from fastapi.responses import FileResponse
+from fastapi.staticfiles import StaticFiles
 
 from controllers import StudentController
 from repositories import PostgresStudentRepo
@@ -18,8 +19,9 @@ service = NaiveStudentService(repo)
 controller = StudentController(service)
 
 app.include_router(controller.router)
+app.mount("/assets", StaticFiles(directory="dist/assets"), name="assets")
 
 
 @app.get("/")
 def home():
-    return FileResponse("index.html")
+    return FileResponse("dist/index.html")
