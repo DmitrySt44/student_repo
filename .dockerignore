@@ -4,3 +4,6 @@ __pycache__/
 venv/
 .git/
 .vscode/
+node_modules/
+dist/
+.npm-cache/
