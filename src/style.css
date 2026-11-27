@@ -1,0 +1,183 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  padding: 40px 20px;
+  background: #f4f6f9;
+  color: #333;
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  width: min(100%, 800px);
+  margin: 0 auto;
+  padding: 30px;
+  border-radius: 8px;
+  background: #fff;
+  box-shadow: 0 2px 8px rgb(0 0 0 / 8%);
+}
+
+h1 {
+  margin: 0 0 12px;
+  color: #2c3e50;
+  font-size: 28px;
+  font-weight: 600;
+}
+
+h2 {
+  margin: 24px 0 8px;
+  color: #2c3e50;
+  font-size: 19px;
+  font-weight: 600;
+}
+
+.total-count {
+  margin: 0 0 24px;
+  color: #555;
+}
+
+.total-count strong {
+  color: #2c3e50;
+}
+
+.add-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.add-form input,
+.search-input {
+  min-height: 40px;
+  padding: 9px 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  background: #fff;
+  color: #333;
+  font: 14px Arial, sans-serif;
+}
+
+.add-form input:focus,
+.search-input:focus {
+  border-color: #52799e;
+  outline: 2px solid rgb(82 121 158 / 18%);
+}
+
+.add-form input {
+  flex: 1 1 190px;
+}
+
+.search-input {
+  display: block;
+  width: 100%;
+  margin: 15px 0;
+}
+
+button {
+  padding: 10px 15px;
+  border: 0;
+  border-radius: 5px;
+  background: #2878d0;
+  color: #fff;
+  cursor: pointer;
+  font: 14px Arial, sans-serif;
+}
+
+button:hover {
+  background: #1c5fa8;
+}
+
+button:disabled {
+  cursor: wait;
+  opacity: 0.65;
+}
+
+.actions {
+  white-space: nowrap;
+}
+
+.actions button {
+  margin: 2px;
+}
+
+.edit-button {
+  background: #687786;
+}
+
+.edit-button:hover {
+  background: #4c5965;
+}
+
+.delete-button {
+  background: #dc4c4c;
+}
+
+.delete-button:hover {
+  background: #b83232;
+}
+
+.error-message {
+  margin: 0 0 16px;
+  color: #a52d2d;
+}
+
+.table-wrap {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  min-width: 570px;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+th,
+td {
+  padding: 12px;
+  border-bottom: 1px solid #e1e5e9;
+}
+
+th {
+  background: #f1f3f5;
+  color: #333;
+  font-weight: 600;
+}
+
+tbody tr:hover {
+  background: #f8f9fa;
+}
+
+.message-cell {
+  padding: 24px 12px;
+  color: #666;
+  text-align: center;
+}
+
+@media (max-width: 600px) {
+  body {
+    padding: 20px 12px;
+  }
+
+  .container {
+    padding: 20px 16px;
+  }
+
+  h1 {
+    font-size: 24px;
+  }
+
+  th,
+  td {
+    padding: 10px 8px;
+  }
+
+  .actions button {
+    padding: 8px 9px;
+    font-size: 12px;
+  }
+}
